@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "cxx",
+  "version": "${version}",
+  "name": "CXX Client",
+  "description": "Visual client by CvX.",
+  "authors": ["CvX"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.cvx.cxx.CxxClient"] },
+  "mixins": ["cxx.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
