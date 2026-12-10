@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.cvx.cxx.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["HeadItemMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
